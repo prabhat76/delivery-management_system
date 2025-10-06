@@ -1,0 +1,57 @@
+.live-tracking {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+
+  h2 {
+    margin: 0 0 1rem 0;
+    color: #2c3e50;
+  }
+
+  .partners-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .partner-card {
+    border: 1px solid #ecf0f1;
+    border-radius: 8px;
+    padding: 1rem;
+    background: #fafbfc;
+
+    .partner-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.5rem;
+
+      h4 {
+        margin: 0;
+        color: #2c3e50;
+      }
+
+      .status {
+        padding: 0.25rem 0.75rem;
+        border-radius: 12px;
+        font-size: 0.8rem;
+        font-weight: bold;
+
+        &.active { background: #d5f4e6; color: #27ae60; }
+        &.delivering { background: #fff3cd; color: #f39c12; }
+        &.idle { background: #f8d7da; color: #e74c3c; }
+      }
+    }
+
+    .location-info p {
+      margin: 0.25rem 0;
+      font-size: 0.9rem;
+      color: #7f8c8d;
+    }
+
+    .map-preview {
+      margin-top: 1rem;
+    }
+  }
+}
